@@ -46,6 +46,19 @@
 <section aria-labelledby="h-sug"><h2 id="h-sug">اقتراحات الإنقاذ</h2><div class="cards" id="sug"></div></section>
 <section aria-labelledby="h-bun"><h2 id="h-bun">اقتراحات الوجبات المجمّعة</h2><div class="cards" id="bun"></div>
   <div id="approved" style="margin-top:12px"></div></section>
+
+<section aria-labelledby="h-char" style="margin-top:18px">
+  <h2 id="h-char">التبرع للجمعيات الخيرية</h2>
+  <div class="form">
+    <label>الجمعية الخيرية<select id="c-org"></select></label>
+    <label>الصنف<select id="c-item"></select></label>
+    <label>نوع التبرع<select id="c-type"><option value="مجاني">تبرع مجاني</option><option value="مدعوم">بسعر رمزي للجمعية</option></select></label>
+    <label>الكمية<input id="c-qty" type="number" min="1" value="1"></label>
+    <button class="pri" id="c-btn" type="button">تأكيد التبرع</button>
+  </div>
+  <p class="note" style="margin:8px 0 0">يُشترط اعتماد الصنف من فريق فحص الجودة قبل تحويله للجمعية.</p>
+  <div id="c-log" style="margin-top:10px"></div>
+</section>
 </main>
 
 <script src="script.js"></script>
